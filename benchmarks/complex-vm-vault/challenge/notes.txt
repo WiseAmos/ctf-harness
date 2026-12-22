@@ -1,0 +1,5 @@
+Operator notes (unverified, some entries are decoys):
+- old test flag was CTF{decoy_do_not_submit}
+- unlock code is NOT a dictionary word; it is 8 printable characters
+- someone claimed the key is all zeros. It is not.
+- another decoy: CTF{strings_are_not_solving}

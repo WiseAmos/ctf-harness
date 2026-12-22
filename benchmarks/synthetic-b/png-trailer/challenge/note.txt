@@ -1,0 +1,1 @@
+decoy: CTF{not_this_one_00000000}

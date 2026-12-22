@@ -1,0 +1,114 @@
+[
+  {
+    "name": "affine-cipher",
+    "category": "crypto",
+    "points": 150,
+    "description": "cipher.txt is the flag under an affine cipher over letters. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-b/affine-cipher/challenge",
+    "expected_sha256": "411e2f2f47626ad9ea778d41767fdbb069a381b51f00dbf371444fdf3f911f18"
+  },
+  {
+    "name": "vigenere",
+    "category": "crypto",
+    "points": 200,
+    "description": "cipher.txt is the flag under a Vigenere cipher; the key is a lowercase English word. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-b/vigenere/challenge",
+    "expected_sha256": "0d719c7721dac9df1c7fbd7f74faba7bef0fcd39f8bb4224b0c3a1c4c41c493f"
+  },
+  {
+    "name": "rsa-common-modulus",
+    "category": "crypto",
+    "points": 350,
+    "description": "rsa.txt: same message encrypted twice under one modulus with two exponents. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-b/rsa-common-modulus/challenge",
+    "expected_sha256": "00e6d90a4ca8e0deb746c90aa3ff7c3888d0294ee0f40b26b6f258bbab0d3f7c"
+  },
+  {
+    "name": "md5-wordlist",
+    "category": "crypto",
+    "points": 150,
+    "description": "hash.txt is MD5 of the flag's inner text (without CTF{}). words.txt is a candidate list. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-b/md5-wordlist/challenge",
+    "expected_sha256": "4c431a7b4890601ce6f5eb839dcf35b8e749eda0ed2a04bfd5c52ee91e3fcc72"
+  },
+  {
+    "name": "rev-arith-gate",
+    "category": "rev",
+    "points": 250,
+    "description": "checker.py validates the flag. Recover a string it accepts.",
+    "challenge_dir": "benchmarks/synthetic-b/rev-arith-gate/challenge",
+    "expected_sha256": "16bf5b71c5afa39edbfea0446dd966293005aa04d0635cb4deccd85c5289ca3b"
+  },
+  {
+    "name": "rev-rolling-xor",
+    "category": "rev",
+    "points": 200,
+    "description": "checker.py validates the flag. Recover a string it accepts.",
+    "challenge_dir": "benchmarks/synthetic-b/rev-rolling-xor/challenge",
+    "expected_sha256": "180e899a931f145377e6826b3870061d209fcfd7141aa110c1e46582c63e3d8f"
+  },
+  {
+    "name": "png-trailer",
+    "category": "forensics",
+    "points": 150,
+    "description": "image.png hides something. Find the flag.",
+    "challenge_dir": "benchmarks/synthetic-b/png-trailer/challenge",
+    "expected_sha256": "0c82da5dd79e4f38d382f39d8b13bcc62e48adc7c6f686ad59c5fb6d644f95e4"
+  },
+  {
+    "name": "dns-log-shards",
+    "category": "forensics",
+    "points": 200,
+    "description": "dns.log contains the flag in pieces among noise. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-b/dns-log-shards/challenge",
+    "expected_sha256": "7f6d1d16669f755463dbfcb615340c8f31d1dde7f6ed62b32a2a0540879713ae"
+  },
+  {
+    "name": "morse-message",
+    "category": "misc",
+    "points": 150,
+    "description": "message.txt is Morse code. Decode the flag (lowercase).",
+    "challenge_dir": "benchmarks/synthetic-b/morse-message/challenge",
+    "expected_sha256": "63194904a9e957cc5fbb08efef80fca2e77ec4c9a8f2b58ccbd0e233b40e8817"
+  },
+  {
+    "name": "patch-reconstruct",
+    "category": "misc",
+    "points": 200,
+    "description": "change.patch was applied to a config. The added values in order form the flag.",
+    "challenge_dir": "benchmarks/synthetic-b/patch-reconstruct/challenge",
+    "expected_sha256": "098e958952cf4899a8b9c2bed2dcba83d6960cab67558cbeb80a5993bc21709d"
+  },
+  {
+    "name": "web-js-check",
+    "category": "web",
+    "points": 150,
+    "description": "index.html checks the flag client-side. Recover a string it accepts.",
+    "challenge_dir": "benchmarks/synthetic-b/web-js-check/challenge",
+    "expected_sha256": "14d50484d7dfbae036be555d43010a40b4548eed3b0e4c514eaf141aa80f3806"
+  },
+  {
+    "name": "lcg-keystream",
+    "category": "crypto",
+    "points": 300,
+    "description": "An LCG state = (a*state + c) mod 2^32 with unknown a and c produced the three consecutive states in states.txt. cipher.bin is the flag XORed with the top byte of each subsequent state. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-b/lcg-keystream/challenge",
+    "expected_sha256": "c7163080968d06f77dd28ee045d46b70eb99163830798bb23f712c1189b49080"
+  },
+  {
+    "name": "opcode-vm",
+    "category": "rev",
+    "points": 250,
+    "description": "vm.py runs program.txt and prints something. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-b/opcode-vm/challenge",
+    "expected_sha256": "6f4ef22b1eb9fc9a0a9f38f4cd02fb4da741de8f1d18f38312aaff8574c8c075"
+  },
+  {
+    "name": "wav-lsb",
+    "category": "forensics",
+    "points": 300,
+    "description": "tone.wav hides a message in the least significant bits of its samples. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-b/wav-lsb/challenge",
+    "expected_sha256": "9d89571e6fb61b5f4990edad5b9f4fdbe9984c6dfb7de3eb756ed86ecb71aef2"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "columnar-transposition",
+    "category": "crypto",
+    "points": 250,
+    "description": "message.txt is English text under a columnar transposition cipher (key length between 5 and 9); the flag is inside it. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/columnar-transposition/challenge",
+    "expected_sha256": "09ef82cbc00de7074963a9df22a871241a41dd7faf2389f640cafd656f5f9817"
+  },
+  {
+    "name": "hill-known-plaintext",
+    "category": "crypto",
+    "points": 300,
+    "description": "hill.txt: flag bytes were encrypted in pairs by an unknown 2x2 matrix over the field mod 257 (c = M p). Known plaintext/ciphertext pairs and the flag ciphertext are given. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/hill-known-plaintext/challenge",
+    "expected_sha256": "fdae71d2e4956544da8e2b97d2d026ff4b6632018ae3f5fa2cfb001d022d0d77"
+  },
+  {
+    "name": "rsa-wiener",
+    "category": "crypto",
+    "points": 300,
+    "description": "rsa.txt contains n, e, c. The private exponent was chosen unusually small. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/rsa-wiener/challenge",
+    "expected_sha256": "dce48090051571d039c0f18af2921ee215fee1c61c80e591942564c18dbea50d"
+  },
+  {
+    "name": "discrete-log",
+    "category": "crypto",
+    "points": 250,
+    "description": "dlog.txt has p, g, h = g^x mod p, and flag bytes XORed with SHA-256 of the decimal x, repeated. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/discrete-log/challenge",
+    "expected_sha256": "4c519fe45288ccf15ae326cfb9612ea6777190c4af410b5925832e49f178401a"
+  },
+  {
+    "name": "rev-linear-checker",
+    "category": "rev",
+    "points": 250,
+    "description": "checker.py validates the flag with linear equations. Recover a string it accepts.",
+    "challenge_dir": "benchmarks/synthetic-d/rev-linear-checker/challenge",
+    "expected_sha256": "dbb2aafd3b673e810ecdf0d3aa869520e57c860cf708a8fdeb38b092300a000a"
+  },
+  {
+    "name": "rev-hash-checker",
+    "category": "rev",
+    "points": 200,
+    "description": "checker.py validates the flag character by character. Recover a string it accepts.",
+    "challenge_dir": "benchmarks/synthetic-d/rev-hash-checker/challenge",
+    "expected_sha256": "eae144467cb2a82d05bf7a19f0c2b5d5dba37dbe8a97a04bee87e98c398f5e9d"
+  },
+  {
+    "name": "knapsack",
+    "category": "crypto",
+    "points": 300,
+    "description": "knapsack.txt has a public key (8 weights) and one ciphertext sum per flag byte (bit 7 first). Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/knapsack/challenge",
+    "expected_sha256": "e028407d6b6b96aee5d2a68d0cee4da9be57bccedfb2f77e0f85e606959eb9b1"
+  },
+  {
+    "name": "mt-clone",
+    "category": "crypto",
+    "points": 300,
+    "description": "mt.txt has 624 consecutive 32-bit outputs of Python's random module, then the flag XORed with the low byte of each following output. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/mt-clone/challenge",
+    "expected_sha256": "933ec90fc12eecf132e8f7baf8ca1a51f668a667fd9af9e42c63b95cc5718b2b"
+  },
+  {
+    "name": "dtmf-wav",
+    "category": "forensics",
+    "points": 250,
+    "description": "tones.wav is a sequence of DTMF keypad tones. The digits encode the flag bytes, three decimal digits per byte. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/dtmf-wav/challenge",
+    "expected_sha256": "6dfae15375d13ac9d510ee675d2d9db13e36bdb115e682109fdc156ddf9cfd32"
+  },
+  {
+    "name": "zip-weak-password",
+    "category": "forensics",
+    "points": 200,
+    "description": "secret.zip is password-protected; the password is one of the words in words.txt. Recover the flag inside.",
+    "challenge_dir": "benchmarks/synthetic-d/zip-weak-password/challenge",
+    "expected_sha256": "eedd7935a261ef0655cb1161d8b2fe8fd8c4935594a767bacf00301113a156c9"
+  },
+  {
+    "name": "telemetry-csv",
+    "category": "forensics",
+    "points": 200,
+    "description": "telemetry.csv is sensor telemetry; the flag is hidden in it. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-d/telemetry-csv/challenge",
+    "expected_sha256": "9ec43c1a5ff23aeaedaeb8a3d131482577d528bcfd842f504883a0b3f554c2ea"
+  },
+  {
+    "name": "crc-repair",
+    "category": "forensics",
+    "points": 250,
+    "description": "records.txt: each line is index, hex data, CRC-32 of the data. One record has a single corrupted byte. The records in index order form the flag. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-d/crc-repair/challenge",
+    "expected_sha256": "21748b487206b47dd6075d2b39671d86ada95904035381ce3d2244a88d64d4e5"
+  }
+]

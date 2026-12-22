@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+runs/
+.branch-*.json
+blackboard.json
+.env
+*.key
+*.token
+benchmarks/nyu-dev-static/
+benchmarks/nyu-test-static/
+benchmarks/quickjs-final/
+benchmarks/results*.json
+benchmarks/manifest-nyu*.json
+benchmarks/manifest-ablation*.json
+benchmarks/manifest-rerun*.json
+benchmarks/manifest-vigenere-only.json

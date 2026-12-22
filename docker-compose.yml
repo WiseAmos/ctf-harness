@@ -1,0 +1,24 @@
+# Run:  OPENROUTER_API_KEY=... docker compose run --rm solver run \
+#         --dir /challenge --name web1 --category web --points 200 \
+#         --description "..." --models <model-id>
+#
+# HONEST LIMITATION: the coordinator (which needs the model API) and the
+# shell tool currently run in the same container, so network cannot be
+# fully off -- the model API needs egress, and shell commands inherit it.
+# Mitigations for now: no host secrets mounted, read-only rootfs, the
+# challenge dir is the only writable mount, and you should only point it
+# at authorised CTF/lab targets. The proper fix (v2) is splitting the
+# tool executor into its own network-restricted container that the
+# host-side coordinator drives -- see README "Roadmap".
+services:
+  solver:
+    build: .
+    read_only: true
+    tmpfs:
+      - /tmp
+    volumes:
+      - ./challenge:/challenge
+    environment:
+      - OPENROUTER_API_KEY
+    mem_limit: 2g
+    cpus: 2.0

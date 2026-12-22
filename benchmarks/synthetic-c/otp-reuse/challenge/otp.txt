@@ -1,0 +1,3 @@
+c1 = 91438a752f870997b6e3a241776fba435124c1a98111a2
+c2 = bf72a97a7f8b08e8a5f2f7467a55aa190421d0f9c519bb
+known_plaintext = meet me at the old brid

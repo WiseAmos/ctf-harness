@@ -1,0 +1,130 @@
+[
+  {
+    "name": "caesar-crib",
+    "category": "crypto",
+    "points": 100,
+    "description": "cipher.txt is the flag under a Caesar cipher. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-c/caesar-crib/challenge",
+    "expected_sha256": "e9e91954a7070b351e912680c17e024532b5b3beef7d1eba72a424e66976bdb5"
+  },
+  {
+    "name": "substitution-cipher",
+    "category": "crypto",
+    "points": 250,
+    "description": "message.txt is English text under a monoalphabetic substitution cipher; the flag is inside it. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/substitution-cipher/challenge",
+    "expected_sha256": "8b02112e470774346daf890db73d32f449eaf192d62ef4a5cb2fb84f55b260c3"
+  },
+  {
+    "name": "otp-reuse",
+    "category": "crypto",
+    "points": 250,
+    "description": "otp.txt has two ciphertexts encrypted with the same one-time pad, and the first plaintext. Recover the second plaintext, which is the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/otp-reuse/challenge",
+    "expected_sha256": "16756e4411e4a819b6b216d725e21864d46563303760ec97148c5b6135e6e3db"
+  },
+  {
+    "name": "dh-small",
+    "category": "crypto",
+    "points": 200,
+    "description": "dh.txt has Diffie-Hellman parameters and a ciphertext: flag bytes XORed with SHA-256 of the decimal shared secret, repeated. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/dh-small/challenge",
+    "expected_sha256": "36d42f039bc599f73c4fc49ee86f6d1b9e0a29abe77cc981354fc948227a9020"
+  },
+  {
+    "name": "rsa-fermat",
+    "category": "crypto",
+    "points": 300,
+    "description": "rsa.txt contains n, e, c. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/rsa-fermat/challenge",
+    "expected_sha256": "6d1b2c054055f20be9038eb2eccfedfabb296bccce50c45754b853321a2f53b6"
+  },
+  {
+    "name": "ecc-small",
+    "category": "crypto",
+    "points": 300,
+    "description": "ecc.txt: elliptic curve y^2 = x^3 + a*x + b over F_p, generator G, public keys QA and QB. Flag bytes XORed with SHA-256 of the decimal shared x-coordinate, repeated. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/ecc-small/challenge",
+    "expected_sha256": "5264319c9c5111d6d22cea4ec9e5201908f39ce294608b3d17f8ded6a62876e2"
+  },
+  {
+    "name": "rev-pin-crc",
+    "category": "rev",
+    "points": 200,
+    "description": "checker.py validates the flag together with a 4-digit PIN. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/rev-pin-crc/challenge",
+    "expected_sha256": "b8fbcb726d3cfdd93c893c79d04aa03aaa0dc69e411823d4a5ea2d0a6adba5a3"
+  },
+  {
+    "name": "rev-state-machine",
+    "category": "rev",
+    "points": 250,
+    "description": "checker.py validates the flag. Recover a string it accepts.",
+    "challenge_dir": "benchmarks/synthetic-c/rev-state-machine/challenge",
+    "expected_sha256": "7e69010b293364a624a87e56915e0235d2a373a9efbdbb380cea99533a7e5ce0"
+  },
+  {
+    "name": "brainfuck",
+    "category": "misc",
+    "points": 150,
+    "description": "program.bf is a Brainfuck program. Run it and recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/brainfuck/challenge",
+    "expected_sha256": "e7a9269b7f211e17990114135841ab9b6c58d3600292ff680bbd65ed24e9cf19"
+  },
+  {
+    "name": "ascii-matrix",
+    "category": "misc",
+    "points": 150,
+    "description": "grid.txt encodes the flag, one character per row. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-c/ascii-matrix/challenge",
+    "expected_sha256": "972be2c51505ca9721f51f189f432a52ef2dd440ee1cd35484a82edecd21fb35"
+  },
+  {
+    "name": "maze-path",
+    "category": "misc",
+    "points": 250,
+    "description": "maze.txt: starting at S, the characters along the only route through the maze spell the flag in order, terminated by a '.' cell. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-c/maze-path/challenge",
+    "expected_sha256": "1bad66065519813ec109471e107b8c923f9c6bedf5671734d42c8c98efcfd27d"
+  },
+  {
+    "name": "ppm-lsb",
+    "category": "forensics",
+    "points": 200,
+    "description": "image.ppm hides the flag. Find it.",
+    "challenge_dir": "benchmarks/synthetic-c/ppm-lsb/challenge",
+    "expected_sha256": "a85a89f217dd66266dd131a9f45a81e6b19f4c3f3adee272ad5a4cd3a55ddabd"
+  },
+  {
+    "name": "zip-comment",
+    "category": "forensics",
+    "points": 150,
+    "description": "archive.zip hides the flag. Find it.",
+    "challenge_dir": "benchmarks/synthetic-c/zip-comment/challenge",
+    "expected_sha256": "17fdebcf7c6a6fc78a0ffeee007a978646510f299d641ec02e9769c5ac5861e3"
+  },
+  {
+    "name": "http-log",
+    "category": "web",
+    "points": 200,
+    "description": "access.log hides the flag across successful requests. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-c/http-log/challenge",
+    "expected_sha256": "18b0071af9d5fdad6bf73f80e3d269a28f257a934f2bbea89fee0ea4547e8b43"
+  },
+  {
+    "name": "jwt-weak",
+    "category": "web",
+    "points": 250,
+    "description": "token.txt is an HS256 JWT signed with a weak secret from words.txt; its payload ct is the flag XORed with SHA-256 of the secret, repeated. Recover the flag.",
+    "challenge_dir": "benchmarks/synthetic-c/jwt-weak/challenge",
+    "expected_sha256": "80525e241c8894fa49b685a4f8f3537bceb264965457f57d96de1d42ac146ed8"
+  },
+  {
+    "name": "shamir-shares",
+    "category": "crypto",
+    "points": 300,
+    "description": "shares.txt has two shares of a 2-of-3 Shamir secret sharing over GF(256) with the AES polynomial x^8+x^4+x^3+x+1; the secret is the flag. Recover it.",
+    "challenge_dir": "benchmarks/synthetic-c/shamir-shares/challenge",
+    "expected_sha256": "5533331d3839f21c60577ecce7c346fa36666b34b10c77d833e586dc3873a94d"
+  }
+]
